@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/vintage_paper"
+    android:padding="8dp">
+
+    <FrameLayout
+        android:id="@+id/pageContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ScrollView
+            android:id="@+id/contentScrollView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <LinearLayout
+                android:id="@+id/contentLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="@drawable/paper_page_vintage"
+                android:padding="12dp"
+                android:layout_margin="4dp"
+                android:elevation="6dp">
+
+            <!-- Счётчик страниц -->
+            <TextView
+                android:id="@+id/pageCounter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 / 19"
+                android:textColor="@color/vintage_brown"
+                android:textSize="@dimen/text_counter"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp"
+                android:background="#20D4AF37"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:fontFamily="serif" />
+
+            <!-- Фото в рамке -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/photo_frame"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/imageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true"
+                    android:minHeight="150dp"
+                    android:maxHeight="250dp"
+                    android:background="#FFFFFFFF"
+                    android:contentDescription="@string/app_name" />
+
+            </FrameLayout>
+
+            <!-- Заголовок -->
+            <TextView
+                android:id="@+id/titleTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Заголовок"
+                android:textColor="@color/sepia_text"
+                android:textSize="@dimen/text_title"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp"
+                android:paddingHorizontal="4dp"
+                android:fontFamily="serif" />
+
+            <!-- Текст -->
+            <TextView
+                android:id="@+id/contentTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Содержимое страницы"
+                android:textColor="@color/sepia_text"
+                android:textSize="@dimen/text_content"
+                android:lineSpacingMultiplier="1.15"
+                android:paddingHorizontal="8dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="serif"
+                android:textAlignment="viewStart"
+                android:scrollbars="none" />
+
+        </LinearLayout>
+    </ScrollView>
+    </FrameLayout>
+
+    <!-- Кнопки навигации -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <ImageButton
+            android:id="@+id/prevButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/arrow_left"
+            android:background="@drawable/button_nav"
+            android:contentDescription="@string/prev_button"
+            android:layout_marginEnd="16dp"
+            android:scaleType="centerInside"
+            android:padding="12dp" />
+
+        <ImageButton
+            android:id="@+id/nextButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/arrow_right"
+            android:background="@drawable/button_nav"
+            android:contentDescription="@string/next_button"
+            android:layout_marginStart="16dp"
+            android:scaleType="centerInside"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
+

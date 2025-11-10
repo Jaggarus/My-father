@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\anim_page_flip_left.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\anim\\page_flip_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_paper_page_vintage.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\paper_page_vintage.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_book_cover.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\book_cover.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_photo_frame_simple.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\photo_frame_simple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_photo_frame.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\photo_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\anim_page_flip_right_in.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\anim\\page_flip_right_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_vintage_paper.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\vintage_paper.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_paper_page.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\paper_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_button_nav.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\button_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\anim_page_flip_right.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\anim\\page_flip_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_arrow_right.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_arrow_left.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\arrow_left.xml"
+    },
+    {
+        "merged": "ru.photobook.khamelyanin.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "ru.photobook.khamelyanin.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\anim_page_flip_left_out.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\anim\\page_flip_left_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-merged_res-32:\\drawable_paper_texture.xml.flat",
+        "source": "C:\\Users\\Root\\.gradle\\daemon\\8.2\\ru.photobook.khamelyanin.app-main-34:\\drawable\\paper_texture.xml"
+    }
+]

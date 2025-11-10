@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Внешняя тень обложки -->
+    <item
+        android:top="12dp"
+        android:left="12dp"
+        android:right="0dp"
+        android:bottom="0dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#60000000" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+    <!-- Основная обложка - тёмно-коричневая/золотая -->
+    <item
+        android:top="6dp"
+        android:left="6dp"
+        android:right="6dp"
+        android:bottom="6dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#FF8B4513"
+                android:centerColor="#FFD4AF37"
+                android:endColor="#FF6B4423" />
+            <corners android:radius="8dp" />
+            <stroke
+                android:width="3dp"
+                android:color="#FFD4AF37" />
+        </shape>
+    </item>
+    <!-- Внутренняя рамка -->
+    <item
+        android:top="12dp"
+        android:left="12dp"
+        android:right="12dp"
+        android:bottom="12dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#00000000" />
+            <stroke
+                android:width="2dp"
+                android:color="#FFD4AF37" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+</layer-list>
+

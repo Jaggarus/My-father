@@ -1,0 +1,51 @@
+Создай Android-проект со следующей структурой:
+
+Package: ru.photobook.khamelyanin
+App Name: Хамельянин • Фотобиография
+Min SDK: 21
+
+Приложение-книга с 19 страницами о фотокорреспонденте.
+
+MainActivity.java:
+- Массив из 19 объектов Page(title, content, imageUrl)
+- Кнопки prev/next для навигации
+- ImageView для фото (Glide library)
+- TextView для заголовка и текста
+- Счётчик страниц
+
+Layout (activity_main.xml):
+- ScrollView с LinearLayout
+- CardView для фото
+- Кнопки навигации внизу
+- Винтажная цветовая схема (сепия, крем, золото)
+
+build.gradle dependencies:
+- androidx.appcompat
+- material
+- glide:4.15.1
+
+Содержимое 19 страниц:
+1. Обложка с портретом
+2. Досье
+3. Путь к мечте
+4. Награды (фото орденов)
+5. Церемония (фото)
+6. Становление 1983-1990
+7. Кавказ 1992-1993 (фото Назрани)
+8. Октябрь 1993 (фото Белого дома)
+9. Танки (фото)
+10. Чечня 1994-1996
+11. Философия
+12. Ключевые проекты
+13. Путч 1991 (фото)
+14. Смена эпох (фото)
+15. Беспорядки (фото)
+16. Эвакуация (фото)
+17. Наследие
+18. Личная жизнь
+19. Задняя обложка
+
+URL фотографий:
+- Портрет: https://pplx-res.cloudinary.com/image/upload/v1762803296/pplx_project_search_images/5aac686f96917d424fe87b4709f56c588b1509b2.png
+- Ордена: https://pplx-res.cloudinary.com/image/upload/v1762801025/pplx_project_search_images/a2e39f678d991a70eb7c8df33f6c5c2be2d5f1d3.png
+(и так далее - всего 10 URL)
